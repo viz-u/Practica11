@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444095648258",
+    "project_id": "fir-login-6f2d4",
+    "storage_bucket": "fir-login-6f2d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444095648258:android:0d930cd43c1f4e4dc3cd1b",
+        "android_client_info": {
+          "package_name": "mx.edu.itesca.practica11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlu9-GuGFG2aQ7mmkCFppWyi8Ouye7FWs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
